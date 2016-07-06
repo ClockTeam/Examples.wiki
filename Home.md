@@ -10,10 +10,10 @@ very low poly chibi character http://www.blendswap.com/blends/view/12199
 low poly men http://www.blendswap.com/blends/view/2949  
 men http://www.blendswap.com/blends/view/17233  
 men http://www.blendswap.com/blends/view/14397  
-skeleton with sword and shield http://www.blendswap.com/blends/view/74226  
 
 ### Monster / Animals
 
+skeleton with sword and shield http://www.blendswap.com/blends/view/74226  
 Merguns http://www.blendswap.com/blends/view/14391  
 Swampler http://www.blendswap.com/blends/view/45551  
 Velociraptor http://www.blendswap.com/blends/view/68408  
