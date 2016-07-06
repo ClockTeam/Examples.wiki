@@ -2,7 +2,7 @@
 
 ## Possible Asset
 
-Assets found somewhere that could be useful and be used by their license.
+Assets found somewhere that could be useful and can be used license wise.
 
 ### Characters
 
