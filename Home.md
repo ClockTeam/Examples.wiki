@@ -40,3 +40,4 @@ a FPS game made with the Blender game engine http://www.blendswap.com/blends/vie
 ### Misc
 
 sword and shield http://www.blendswap.com/blends/view/4465  
+gaseous sun http://www.blendswap.com/blends/view/66672  
